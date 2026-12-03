@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in Mana does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. Please do not include private messages, server addresses,
+        recovery codes or safety codes in this public report. For security problems, email
+        karguz609@gmail.com instead.
+  - type: input
+    id: version
+    attributes:
+      label: Mana version
+      description: The version of the release you installed.
+      placeholder: 0.5.0-alpha.1
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [Android, iPhone or iPad (sideloaded), iPhone or iPad (web app), Windows, Linux, Browser]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a space
+        2. Tap ...
+        3. See ...
+  - type: textarea
+    id: screens
+    attributes:
+      label: Screenshots
+      description: Optional. Please hide names and messages.

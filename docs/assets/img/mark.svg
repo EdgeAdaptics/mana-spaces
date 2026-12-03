@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6D4AFF"/>
+      <stop offset="0.6" stop-color="#C2338A"/>
+      <stop offset="1" stop-color="#FFB547"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="32.4" fill="url(#aurora)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="8.1">
+    <circle cx="42.12" cy="54" r="21.6"/>
+    <circle cx="65.88" cy="54" r="21.6"/>
+  </g>
+</svg>

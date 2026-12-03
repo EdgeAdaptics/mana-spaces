@@ -1,0 +1,20 @@
+name: Idea or request
+description: Suggest something that would make Mana better for your people.
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Tell us about the moment or the need, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How do you imagine it working?
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who is it for?
+      options: [Couples, Families, Friends, Trips, Care circles, Server hosts, Everyone]

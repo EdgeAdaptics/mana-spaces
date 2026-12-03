@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy: how Mana Spaces protects what you share</title>
+  <meta name="description" content="What the Mana server can and cannot see, who controls your data, and our privacy policy in plain language.">
+  <meta name="author" content="Karguz (EdgeAdaptics)">
+  <meta name="theme-color" content="#07060d">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://edgeadaptics.github.io/mana-spaces/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mana Spaces">
+  <meta property="og:title" content="Privacy: how Mana Spaces protects what you share">
+  <meta property="og:description" content="What the Mana server can and cannot see, who controls your data, and our privacy policy in plain language.">
+  <meta property="og:url" content="https://edgeadaptics.github.io/mana-spaces/privacy.html">
+  <meta property="og:image" content="https://edgeadaptics.github.io/mana-spaces/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mana Spaces: your people, your space, nobody else.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy: how Mana Spaces protects what you share">
+  <meta name="twitter:description" content="What the Mana server can and cannot see, who controls your data, and our privacy policy in plain language.">
+  <meta name="twitter:image" content="https://edgeadaptics.github.io/mana-spaces/assets/img/og.png">
+  <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Sora-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Manrope-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Mana Spaces home">
+        <img src="assets/img/mark.svg" width="34" height="34" alt="">
+        <span>mana</span>
+      </a>
+      <nav class="main" aria-label="Main">
+        <a href="index.html#features">Features</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="guide.html">Guide</a>
+        <a href="host.html">Host a server</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+        <a class="cta" href="download.html">Get Mana</a>
+      </nav>
+      <details class="menu">
+        <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+        <nav class="panel" aria-label="Menu">
+          <a href="index.html#features">Features</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="guide.html">Guide</a>
+        <a href="host.html">Host a server</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+          <a class="cta" href="download.html">Get Mana</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap page-head">
+      <p class="eyebrow">Privacy</p>
+      <h1>Built so nobody else <span class="grad">can read it</span></h1>
+      <p class="lead">Mana encrypts what you share on your own device, before it is sent. The
+      server that stores and delivers it holds no key. This page explains, in plain language, what
+      that means and where its limits are.</p>
+    </div>
+
+    <div class="wrap doc">
+      <aside class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#sees">What the server sees</a></li>
+          <li><a href="#choices">Your choices</a></li>
+          <li><a href="#limits">Honest limits</a></li>
+          <li><a href="#policy">Privacy policy</a></li>
+          <li><a href="#operators">For server operators</a></li>
+        </ol>
+      </aside>
+      <div class="prose">
+        <h2 id="how">How it works</h2>
+        <ol class="steps">
+          <li><strong>Your device makes its own keys.</strong> When you create an account, your phone
+          or computer generates secret keys and keeps them in its secure storage. There is no
+          password for anyone to steal or reset.</li>
+          <li><strong>You verify the people you share with.</strong> You compare a short safety code
+          once, in person or on a call. Every account signs its own list of devices, so a device that
+          someone else adds, including a server, receives nothing.</li>
+          <li><strong>Everything is locked before it leaves.</strong> Messages, photos, voice notes,
+          money, plans, status and location are encrypted on your device with keys only the space's
+          verified devices hold. When someone leaves, the space moves to a new key without
+          them.</li>
+          <li><strong>The server stores and delivers locked data.</strong> It cannot unlock it, and it
+          does not need to. Its job is to keep things in order and hand them to the right
+          devices.</li>
+        </ol>
+        <figure class="center">
+          <div class="phone sm"><img src="assets/screens/privacy-safety-code-720.webp" width="720" height="1600" loading="lazy" alt="The Mana privacy screen with a safety code in eight groups of four characters."></div>
+          <figcaption>Compare your safety code once. No password, and the
+          server never sees your keys.</figcaption>
+        </figure>
+
+        <h2 id="sees">What the server can and cannot see</h2>
+        <div class="cards-2">
+          <div class="card">
+            <h3>It cannot see</h3>
+            <ul>
+              <li>Your messages, links, photos, videos and voice notes</li>
+              <li>Your name and your spaces' names and pictures</li>
+              <li>Amounts, budgets, goals, lists and plans</li>
+              <li>Your status, location, places and battery</li>
+              <li>Poll answers, question cards and challenges</li>
+              <li>Your keys, or what is inside your encrypted backup</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>It needs to see</h3>
+            <ul>
+              <li>Your username on that server</li>
+              <li>Which spaces exist, their type, and who is in each</li>
+              <li>Your devices' public keys</li>
+              <li>When locked items are sent, and roughly how large they are</li>
+              <li>The due time of a safety timer, never its message</li>
+              <li>The network address your device connects from</li>
+            </ul>
+          </div>
+        </div>
+        <p>This is the minimum a server needs to deliver locked data to the right devices. Mana adds
+        no analytics, advertising identifiers or trackers, and notifications never contain your
+        content.</p>
+
+        <h2 id="choices">Your choices</h2>
+        <ul>
+          <li><strong>Who can see this.</strong> Share with a whole space or only the people you
+          pick. Others never receive it.</li>
+          <li><strong>Off until you turn it on.</strong> Location, status, battery and link previews
+          start switched off. Location and status end on their own.</li>
+          <li><strong>Leave whenever you like.</strong> Leave a space, block someone, remove a device
+          or delete your account without anyone's approval.</li>
+          <li><strong>Take your data with you.</strong> Export a readable copy of any space.</li>
+        </ul>
+
+        <h2 id="limits">Honest limits</h2>
+        <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 4.2L2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17h.01"/></svg><p><strong>Mana is in private alpha.</strong> Its encryption
+        design is awaiting an independent security review. Until that review is done, please do not
+        rely on Mana for information that would put anyone at risk.</p></div>
+        <ul>
+          <li>People you share with can take screenshots or copy what they see. Mana cannot prevent
+          that.</li>
+          <li>Someone who unlocks your phone can open Mana unless you turn on app lock.</li>
+          <li>Mana is not an emergency service. In danger, call your local emergency number.</li>
+        </ul>
+        <p>Found a security problem? Please report it privately to
+        <a href="mailto:karguz609@gmail.com?subject=Security%20report">karguz609@gmail.com</a>. See our
+        <a href="https://github.com/EdgeAdaptics/mana-spaces/blob/main/SECURITY.md">security policy</a>.</p>
+
+        <h2 id="policy">Privacy policy</h2>
+        <p><em>Last updated 4 December 2026.</em></p>
+        <h3>Who we are</h3>
+        <p>Mana Spaces is made by Karguz (EdgeAdaptics). Contact:
+        <a href="mailto:karguz609@gmail.com">karguz609@gmail.com</a>.</p>
+        <h3>Who controls your data</h3>
+        <p>Mana is self-hosted. Each server is run by an operator, usually someone in your family or
+        circle, and that operator is the controller of the information their server holds. We do not
+        run your server and we do not receive your data. If you have a question about information on
+        a server, ask the person who runs it.</p>
+        <h3>What the apps collect</h3>
+        <p>The apps send nothing to us. They talk only to the servers you add. They contain no
+        analytics, advertising or crash-reporting services. Link previews, when you turn them on and
+        tap one, are fetched by your own device from the website concerned, which then sees your IP
+        address.</p>
+        <h3>What a server stores</h3>
+        <p>Encrypted content it cannot read, and the routing information listed above. Locations are
+        deleted from the server a day after a share ends. Deleting a space removes its locked
+        content and files from the server. Deleting your account removes your recovery key and
+        backup and leaves every space.</p>
+        <h3>This website</h3>
+        <p>This website is hosted on GitHub Pages. It sets no cookies and uses no analytics, fonts or
+        scripts from other sites. GitHub may log visitors' IP addresses for security, as described in
+        GitHub's own privacy statement.</p>
+        <h3>Children</h3>
+        <p>Mana is meant for families, and parents or guardians decide whether a child uses it on a
+        server they trust. We do not knowingly collect any information from children, or from anyone
+        else.</p>
+        <h3>Changes</h3>
+        <p>If this policy changes, we will update this page and the date above. Significant changes
+        will also be noted in the release notes.</p>
+
+        <h2 id="operators">For server operators</h2>
+        <p>When you run a Mana server for other people, you hold the routing information listed
+        above, server logs, and encrypted backups. You cannot read content. Please keep the computer
+        and its backups secure, keep the server updated, tell members before you make changes that
+        affect them, and honour requests to delete an account or space. The operator page never shows
+        anyone's content, names, or who is in which space.</p>
+      </div>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="index.html" aria-label="Mana Spaces home">
+            <img src="assets/img/mark.svg" width="34" height="34" alt="">
+            <span>mana</span>
+          </a>
+          <p class="footer-blurb">Mana (మన) means <em>ours</em> in Telugu. A private, end-to-end
+          encrypted space for the people closest to you, made by Karguz at EdgeAdaptics.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="download.html">Download</a></li>
+            <li><a href="index.html#roadmap">Roadmap</a></li>
+            <li><a href="https://github.com/EdgeAdaptics/mana-spaces/releases">Release notes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="guide.html">User guide</a></li>
+            <li><a href="host.html">Host a server</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="mailto:karguz609@gmail.com">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html#policy">Privacy policy</a></li>
+            <li><a href="https://github.com/EdgeAdaptics/mana-spaces/blob/main/SECURITY.md">Security</a></li>
+            <li><a href="about.html#licence">Licence</a></li>
+            <li><a href="https://edgeadaptics.github.io/">EdgeAdaptics</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>&copy; 2026 Karguz (EdgeAdaptics). All rights reserved.</span>
+        <span>No cookies, no analytics, no trackers.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

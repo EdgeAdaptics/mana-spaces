@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/EdgeAdaptics/mana-spaces/blob/main/SECURITY.md
+    about: Please report security problems privately by email, never in a public issue.
+  - name: Questions and feedback
+    url: mailto:karguz609@gmail.com
+    about: Write to us for help, feedback, partnerships or press.
+  - name: User guide and FAQ
+    url: https://edgeadaptics.github.io/mana-spaces/faq.html
+    about: Many common questions are answered here.

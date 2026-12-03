@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Host a Mana server</title>
+  <meta name="description" content="Run your family's Mana server on a Raspberry Pi, an old laptop or a small edge box at home. No port forwarding, invite-only sign-up and nightly backups.">
+  <meta name="author" content="Karguz (EdgeAdaptics)">
+  <meta name="theme-color" content="#07060d">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://edgeadaptics.github.io/mana-spaces/host.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mana Spaces">
+  <meta property="og:title" content="Host a Mana server">
+  <meta property="og:description" content="Run your family's Mana server on a Raspberry Pi, an old laptop or a small edge box at home. No port forwarding, invite-only sign-up and nightly backups.">
+  <meta property="og:url" content="https://edgeadaptics.github.io/mana-spaces/host.html">
+  <meta property="og:image" content="https://edgeadaptics.github.io/mana-spaces/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mana Spaces: your people, your space, nobody else.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Host a Mana server">
+  <meta name="twitter:description" content="Run your family's Mana server on a Raspberry Pi, an old laptop or a small edge box at home. No port forwarding, invite-only sign-up and nightly backups.">
+  <meta name="twitter:image" content="https://edgeadaptics.github.io/mana-spaces/assets/img/og.png">
+  <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Sora-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Manrope-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Mana Spaces home">
+        <img src="assets/img/mark.svg" width="34" height="34" alt="">
+        <span>mana</span>
+      </a>
+      <nav class="main" aria-label="Main">
+        <a href="index.html#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="guide.html">Guide</a>
+        <a href="host.html" aria-current="page">Host a server</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+        <a class="cta" href="download.html">Get Mana</a>
+      </nav>
+      <details class="menu">
+        <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+        <nav class="panel" aria-label="Menu">
+          <a href="index.html#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="guide.html">Guide</a>
+        <a href="host.html" aria-current="page">Host a server</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+          <a class="cta" href="download.html">Get Mana</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap page-head">
+      <p class="eyebrow">Host a server</p>
+      <h1>Your family's server, <span class="grad">at home</span></h1>
+      <p class="lead">A Raspberry Pi or an old laptop is enough for a family. The server never sees
+      your content, so it does not need to be trusted with it. It only needs to stay switched
+      on.</p>
+      <div class="note info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8h.01"/></svg><p>During the private alpha, the server package is shared
+      with invited hosts. Write to <a href="mailto:karguz609@gmail.com?subject=Mana%20server%20access">karguz609@gmail.com</a>
+      to get it. It includes an installer and the complete operator guide, which your server also
+      shows on its own website.</p></div>
+    </div>
+
+    <div class="wrap doc">
+      <aside class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#need">What you need</a></li>
+          <li><a href="#install">Install</a></li>
+          <li><a href="#reach">Reach it from anywhere</a></li>
+          <li><a href="#signup">Decide who can sign up</a></li>
+          <li><a href="#apps">Offer the apps</a></li>
+          <li><a href="#backups">Backups and moving</a></li>
+          <li><a href="#limits">Storage and limits</a></li>
+          <li><a href="#operator">Operator page</a></li>
+          <li><a href="#update">Updating</a></li>
+          <li><a href="#responsibility">Your responsibilities</a></li>
+        </ol>
+      </aside>
+      <div class="prose">
+        <h2 id="need">What you need</h2>
+        <div class="cards-2">
+          <div class="card"><h3>A small computer</h3><p>A Raspberry Pi 4 or 5 (64-bit) with an SSD, a
+          Jetson-class board or mini PC, any computer running Linux, or Windows with WSL2. It should
+          stay on and plugged in.</p></div>
+          <div class="card"><h3>A home connection</h3><p>Ordinary home broadband is fine. With the
+          recommended setup you need no public IP address and no router changes, even behind
+          carrier-grade NAT.</p></div>
+        </div>
+        <p>The server runs in Docker. It starts on boot and after power cuts, keeps its secrets on
+        the machine, and takes a backup every night.</p>
+
+        <h2 id="install">Install</h2>
+        <ol class="steps">
+          <li>Copy the server package to the computer and run its installer. It installs Docker,
+          sets up the server in <code>/opt/mana</code>, creates the server's secrets and schedules
+          backups.</li>
+          <li>Check that it is running:
+<pre><code>curl http://localhost:8080/readyz      # {"status":"ready"}</code></pre></li>
+          <li>To try it on your home Wi-Fi first, let it listen on your network and use
+          <code>http://&lt;the computer's local address&gt;:8080</code> in the app. Plain
+          <code>http://</code> is accepted only for home-network addresses, and the app marks the
+          connection as not encrypted in transit. Your content is still end-to-end encrypted.</li>
+        </ol>
+
+        <h2 id="reach">Reach it from anywhere</h2>
+        <p>Pick one. Both give your server a public <code>https://</code> address without opening
+        ports on your router, and both work when your internet provider shares one IP address
+        between many homes. Your content stays end-to-end encrypted either way.</p>
+        <div class="cards-2">
+          <div class="card">
+            <span class="tag now">Recommended</span>
+            <h3>Tailscale Funnel</h3>
+            <p>Free and no domain needed. The HTTPS certificate stays on your computer, and
+            Tailscale's relays pass the encrypted traffic through without being able to read it.</p>
+          </div>
+          <div class="card">
+            <span class="tag next">With your own domain</span>
+            <h3>Cloudflare Tunnel</h3>
+            <p>A short address such as <code>mana.example.com</code>, often faster because
+            Cloudflare has servers close to most homes. Cloudflare terminates HTTPS, but your content
+            stays encrypted end to end and unreadable to it.</p>
+          </div>
+        </div>
+        <h3>Tailscale Funnel in three commands</h3>
+<pre><code>curl -fsSL https://tailscale.com/install.sh | sh
+sudo tailscale up
+sudo tailscale funnel --bg 8080</code></pre>
+        <p>The first time, Funnel prints a link: open it while signed in to Tailscale to allow Funnel
+        for your network, then run the last command again. It prints your address, which stays the
+        same after reboots. Set it as the server's public address in its settings file, restart the
+        server, and test it from a phone on mobile data by opening
+        <code>https://&lt;your address&gt;/readyz</code>. Everyone, at home or away, then uses that
+        one address.</p>
+        <p>Every Funnel visitor reaches the server through the same relay, so per-address limits such
+        as sign-ups per minute are shared between them. That is fine for a family.</p>
+        <h3>Cloudflare Tunnel</h3>
+        <p>In the Cloudflare dashboard, create a tunnel under Zero Trust, Networks, Tunnels, and add a
+        public hostname that points at the server. Put the tunnel token and your hostname in the
+        server's settings file, enable the tunnel profile and restart. The operator guide has the
+        exact settings.</p>
+        <p>Have a public IPv4 address at home and prefer your own domain without a tunnel? The server
+        can also get its own Let's Encrypt certificate with port forwarding. Many home connections
+        are behind carrier-grade NAT, where that cannot work, so a tunnel is usually the simpler
+        choice.</p>
+
+        <h2 id="signup">Decide who can sign up</h2>
+        <p>A server on the internet should not let strangers create accounts. The registration
+        setting has three values:</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Setting</th><th scope="col">Who can create an account</th></tr></thead>
+          <tbody>
+            <tr><td><strong>invite</strong> (default)</td><td>Only someone holding a fresh invite to a
+            space, or a sign-up code from you. The very first account on an empty server needs
+            neither, so create yours straight away.</td></tr>
+            <tr><td><strong>open</strong></td><td>Anyone who can reach the server.</td></tr>
+            <tr><td><strong>closed</strong></td><td>Nobody. Existing members keep everything and can
+            still link new devices and use recovery.</td></tr>
+          </tbody>
+        </table></div>
+        <p>Invites are the normal way in: an invite link also lets the person create their account.
+        For anyone else, create a <strong>sign-up code</strong> on the operator page, choosing how
+        many people may use it and for how many days. The code is shown once and stored only as a
+        hash.</p>
+
+        <h2 id="apps">Offer the apps</h2>
+        <p>Your server has its own small website with a Download page, a user guide and a page that
+        opens invite links. Copy app builds from our <a href="https://github.com/EdgeAdaptics/mana-spaces/releases/latest">releases</a> into its
+        downloads folder and they appear on the Download page with their checksums.</p>
+        <p>For iPhone, iPad and browsers, install the web app that comes with each release. The
+        included script checks the release checksum before it swaps the files in, and the web app
+        then appears at <code>https://&lt;your address&gt;/app/</code>. It needs
+        <code>https://</code>, so set up Funnel or a tunnel first.</p>
+
+        <h2 id="backups">Backups and moving to a new computer</h2>
+        <p>The server takes a consistent backup every night and can verify and restore it. Backups
+        contain only encrypted content and the routing data needed to deliver it. Copy them to a USB
+        disk or another computer, so that one failed disk cannot take everything with it.</p>
+        <p>Members' personal backups are locked with their own recovery codes; you cannot open them
+        and do not need to. Moving to a new computer is a restore of the latest backup onto a fresh
+        install.</p>
+
+        <h2 id="limits">Storage and limits</h2>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Limit</th><th scope="col">Default</th></tr></thead>
+          <tbody>
+            <tr><td>Photos, videos and voice notes per space</td><td>2 GiB</td></tr>
+            <tr><td>One photo, video or voice note</td><td>50 MiB</td></tr>
+            <tr><td>One member's encrypted personal backup</td><td>20 MiB</td></tr>
+          </tbody>
+        </table></div>
+        <p>All of these can be changed. In a load test, five spaces of twenty members with live sync,
+        photos and backups ran without errors on an ordinary laptop. A family uses a tiny fraction
+        of that, and a Raspberry Pi 4 with an SSD is plenty.</p>
+
+        <h2 id="operator">Operator page</h2>
+        <p>Set an admin token and open the operator page. It shows health, storage, counts and
+        backups, runs a backup on demand, and manages sign-up codes. It never shows anyone's content,
+        names, or who is in which space.</p>
+
+        <h2 id="update">Updating</h2>
+        <p>Take a backup, install the new server package with the same installer, and it rebuilds and
+        restarts the server. Database changes are applied on start. Update the server before handing
+        out a new app version.</p>
+
+        <h2 id="responsibility">Your responsibilities as a host</h2>
+        <p>When you run a server for other people, you are the operator of that service. You cannot
+        read their content, but you do hold some information about how it is used. Please read
+        <a href="privacy.html#operators">what operators hold</a>, keep the computer updated, keep
+        backups safe, and tell your members before you shut the server down.</p>
+      </div>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="index.html" aria-label="Mana Spaces home">
+            <img src="assets/img/mark.svg" width="34" height="34" alt="">
+            <span>mana</span>
+          </a>
+          <p class="footer-blurb">Mana (మన) means <em>ours</em> in Telugu. A private, end-to-end
+          encrypted space for the people closest to you, made by Karguz at EdgeAdaptics.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="download.html">Download</a></li>
+            <li><a href="index.html#roadmap">Roadmap</a></li>
+            <li><a href="https://github.com/EdgeAdaptics/mana-spaces/releases">Release notes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="guide.html">User guide</a></li>
+            <li><a href="host.html">Host a server</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="mailto:karguz609@gmail.com">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html#policy">Privacy policy</a></li>
+            <li><a href="https://github.com/EdgeAdaptics/mana-spaces/blob/main/SECURITY.md">Security</a></li>
+            <li><a href="about.html#licence">Licence</a></li>
+            <li><a href="https://edgeadaptics.github.io/">EdgeAdaptics</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>&copy; 2026 Karguz (EdgeAdaptics). All rights reserved.</span>
+        <span>No cookies, no analytics, no trackers.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
