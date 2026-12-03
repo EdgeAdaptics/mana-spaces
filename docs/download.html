@@ -72,10 +72,10 @@
         <a class="btn" href="guide.html">Getting started<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="dl-grid">
-        <a class="dl" href="#android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><div><h3>Android</h3><p>Android 7 or newer, phones and tablets.</p><code>mana-&lt;version&gt;-android.apk</code></div></a>
-        <a class="dl" href="#iphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3.5"/><path d="M10 5.5h4"/></svg><div><h3>iPhone and iPad</h3><p>The web app from Safari, or sideload the app.</p><code>mana-&lt;version&gt;-ios-unsigned.ipa</code></div></a>
-        <a class="dl" href="#windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4"/></svg><div><h3>Windows</h3><p>Windows 10 and 11, 64-bit.</p><code>mana-&lt;version&gt;-windows-x64.zip</code></div></a>
-        <a class="dl" href="#linux"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9.5l3 2.5-3 2.5M13 15h4"/></svg><div><h3>Linux</h3><p>Ubuntu 22.04, Debian 12 or newer, 64-bit.</p><code>mana-&lt;version&gt;-linux-x64.tar.gz</code></div></a>
+        <a class="dl" href="#android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><div><h3>Android</h3><p>Android 7 or newer, phones and tablets.</p><code>…-android.apk</code></div></a>
+        <a class="dl" href="#iphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3.5"/><path d="M10 5.5h4"/></svg><div><h3>iPhone and iPad</h3><p>The web app from Safari today. The app to sideload arrives with the next release.</p><code>your server/app/</code></div></a>
+        <a class="dl" href="#windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4"/></svg><div><h3>Windows</h3><p>Windows 10 and 11, 64-bit.</p><code>…-windows-x64.zip</code></div></a>
+        <a class="dl" href="#linux"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9.5l3 2.5-3 2.5M13 15h4"/></svg><div><h3>Linux</h3><p>Ubuntu 22.04, Debian 12 or newer, 64-bit.</p><code>…-linux-x64.tar.gz</code></div></a>
       </div>
     </div>
 
@@ -97,7 +97,7 @@
         <p>Mana does not have one big central server. Each family or group uses its own, often a
         small computer at someone's home. You will need that server's address, which looks like
         <code>mana.example.net</code>. If someone invited you, their invite link already
-        contains it.</p>
+        contains it: open the link on your phone and it takes you through installing and joining.</p>
         <div class="note info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8h.01"/></svg><p>Nobody hosting yet? One person in your circle can
         <a href="host.html">set up a server</a> in about half an hour on a Raspberry Pi or an old
         laptop.</p></div>
@@ -117,7 +117,8 @@
         checksum</a> if you want to be sure the file was not changed on the way.</p>
 
         <h2 id="iphone">iPhone and iPad</h2>
-        <p>Mana is not in the App Store yet. There are two ways to use it today.</p>
+        <p>Mana is not in the App Store yet. Use the web app today; the iPhone app to sideload
+        yourself arrives with the next release.</p>
         <h3>Option 1: the web app (recommended)</h3>
         <ol class="steps">
           <li>In Safari, open your server's address followed by <code>/app/</code>, for example
@@ -131,16 +132,17 @@
         <ul>
           <li><strong>It syncs while it is open.</strong> There are no notifications yet, so open
           Mana to catch up. Safety timers still go off on time, because the server keeps their
-          deadlines, but your shared location only updates while the app is open.</li>
+          deadlines, and the alert waits in your space until each person opens Mana. Your shared
+          location only updates while the app is open.</li>
           <li><strong>Your data lives in this browser, encrypted.</strong> Clearing the site's data
           deletes it from the device. Set up your recovery code and encrypted backup so you can
           always get back in.</li>
           <li><strong>No app lock in the browser.</strong> Use your phone's screen lock, and do not
           use the web app on a shared computer.</li>
         </ul>
-        <h3>Option 2: sideload the iPhone app (advanced)</h3>
-        <p>You can install the iPhone app yourself from the unsigned <code>.ipa</code> file with a
-        free Apple ID. You need a Mac or Windows computer, a USB cable and about fifteen
+        <h3>Option 2: sideload the iPhone app (from the next release)</h3>
+        <p>From the next release, each release includes an unsigned <code>.ipa</code> file that you
+        can install yourself with a free Apple ID. You need a Mac or Windows computer, a USB cable and about fifteen
         minutes.</p>
         <ol class="steps">
           <li>Install AltStore (altstore.io) or Sideloadly (sideloadly.io) on your computer and
@@ -197,7 +199,7 @@
 sha256sum -c SHA256SUMS --ignore-missing
 
 # Windows (PowerShell)
-Get-FileHash .\mana-&lt;version&gt;-windows-x64.zip -Algorithm SHA256</code></pre>
+Get-FileHash .\mana-*-windows-x64.zip -Algorithm SHA256</code></pre>
         <p>If the values differ, do not install the file, and please
         <a href="mailto:karguz609@gmail.com">tell us</a>.</p>
 

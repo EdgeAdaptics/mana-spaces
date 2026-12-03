@@ -57,11 +57,11 @@ often a small computer at home.
 
 | | |
 | --- | --- |
-| **Chat and share** | Messages, links, photos, videos and voice notes. Reply, react, mention, and edit with history. |
+| **Chat and share** | Messages, links, photos and voice notes. Reply, react, mention, and edit with history. |
 | **Status and Now** | Free, busy, travelling or resting, for a while, to the people you pick. |
 | **Location that ends** | Share where you are for a set time, or only that you reached Home. |
-| **Walk with me** | A journey with an expected arrival. If you do not check in, your people are told. |
-| **Safety timers and SOS** | Timers keep running on the server, so alerts go out even if your phone is off. |
+| **Walk with me** | A journey with an expected arrival. If you do not check in, an alert is posted to your space. |
+| **Safety timers and SOS** | Timers keep running on the server, so the alert is posted even if your phone is off. People see it when they open Mana; push notifications are coming next. |
 | **Play together** | Polls, this-or-that, guess-my-answer, question cards and small challenges. |
 | **Money together** | Shared expenses with exact splits, receipts, budgets, goals and settle-up. |
 | **Plans and collections** | Turn a message into a plan; keep lists of places, films and gift ideas. |
@@ -90,11 +90,11 @@ page, each with a `SHA256SUMS` file.
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| Android 7+ | `mana-<version>-android.apk` | Install from the file; not on Google Play yet. |
-| iPhone and iPad | `mana-<version>-ios-unsigned.ipa` | Sideload with AltStore or Sideloadly, or use the web app from Safari. |
-| Windows 10 and 11 | `mana-<version>-windows-x64.zip` | Unzip and run `mana.exe`. |
-| Linux | `mana-<version>-linux-x64.tar.gz` | Ubuntu 22.04, Debian 12 or newer. |
-| Browser | `mana-<version>-web.tar.gz` | For server hosts: served by your server at `/app/`. |
+| Android 7+ | `…-android.apk` | Install from the file; not on Google Play yet. |
+| iPhone and iPad | your server's address + `/app/` | The web app from Safari today. An unsigned `…-ios-unsigned.ipa` to sideload arrives with the next release. |
+| Windows 10 and 11 | `…-windows-x64.zip` | Unzip and run `mana.exe`. |
+| Linux | `…-linux-x64.tar.gz` | Ubuntu 22.04, Debian 12 or newer. |
+| Browser | `…-web.tar.gz` | For server hosts: served by your server at `/app/`. |
 
 Step-by-step instructions for each platform are on the
 [download page](https://edgeadaptics.github.io/mana-spaces/download.html).
@@ -114,11 +114,15 @@ the alpha the server package is shared with invited hosts: write to
 **Can the server owner read our messages?** No. Content is encrypted on your devices with keys the
 server never gets. [What the server can and cannot see](https://edgeadaptics.github.io/mana-spaces/privacy.html#sees).
 
-**Does it work on iPhone?** Yes, as a web app from Safari or by sideloading the app. An App Store
-release is on the roadmap.
+**Does it work on iPhone?** Yes, as a web app from Safari. The app to sideload arrives with the
+next release, and an App Store release is on the roadmap.
 
-**A QR invite did not work for a friend.** Invites work once and expire after 15 minutes. Create a
-fresh one. The QR code opens a normal https link that any phone camera can read.
+**A QR invite did not work for a friend.** Invites work once, for 24 hours unless you pick 1 hour or
+7 days. Create a fresh one. The QR code opens a normal https link that any phone camera can read; if
+Mana warns that a link only works on your home network, the server needs a public address first.
+
+**Will I get notifications?** Not yet; they are coming next. Safety timers and journeys still go
+off on time on the server, and people see the alert when they open Mana.
 
 More in the [FAQ](https://edgeadaptics.github.io/mana-spaces/faq.html).
 
