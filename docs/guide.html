@@ -82,6 +82,7 @@
           <li><a href="#audience">Who can see this</a></li>
           <li><a href="#media">Photos and voice notes</a></li>
           <li><a href="#play">Polls, questions, challenges</a></li>
+          <li><a href="#moments">Rewind, capsules, Campfire</a></li>
           <li><a href="#money">Money and plans</a></li>
           <li><a href="#safety">Safety and location</a></li>
           <li><a href="#servers">More than one server</a></li>
@@ -99,6 +100,32 @@
         <p>Opened an invite link? Then the server is already filled in, and you only need to type
         your name and a username. In a browser or on iPhone, open the server's address followed by
         <code>/app/</code> (see <a href="download.html#iphone">Download</a>).</p>
+        <h3 id="home-network">When the internet is down</h3>
+        <p>If your server sits at home, Mana can keep working on the home Wi-Fi when the home
+        internet goes down. When the server's usual address cannot be reached, phones on that
+        Wi-Fi talk to the server directly over the home network. A <strong>Home network</strong>
+        chip at the top of Chats shows when this is happening, and Mana goes back to the usual
+        address as soon as it answers again.</p>
+        <ul>
+          <li><strong>It checks it is really your server.</strong> Before sending anything, Mana
+          asks the computer that answers to prove its identity with a key it learned earlier over
+          the secure connection. Another network that happens to use the same addresses gets
+          nothing.</li>
+          <li><strong>Where to set it up:</strong> in settings, under <strong>Server and
+          sync</strong>, tap <strong>Home network</strong>. The address usually comes from your
+          server; you can also add one yourself, or switch the fallback off.</li>
+          <li><strong>What it cannot do:</strong> account changes such as adding or removing a
+          device, recovery, backup or invites wait for the internet connection. The web app cannot
+          use the home network, because browsers block plain <code>http://</code> from a secure
+          page; the phone and computer apps can.</li>
+          <li><strong>Show when I'm home</strong> (off unless you turn it on, space by space):
+          while Mana is open and reaches the server over your home Wi-Fi, it lets that space know
+          you are home. When everyone there who turned it on is home, the space shows
+          <em>Everyone's home</em>. Nobody is ever shown as away, and the note fades within about
+          an hour once the app is closed.</li>
+        </ul>
+        <p>On the home network the connection itself is plain <code>http://</code>, but everything
+        you share stays end-to-end encrypted.</p>
 
         <h2 id="account">2. Create your account</h2>
         <ol class="steps">
@@ -239,9 +266,50 @@
           <li><strong>Challenges:</strong> pick a card from the deck, such as "Take a photo of the
           sky today", or write your own. Others tap <strong>I'm in</strong> and <strong>Mark
           done</strong> with a note or a photo. No points, streaks, winners or penalties.</li>
+          <li id="spin"><strong>Pick for us:</strong> can't decide? Tap <strong>+</strong>, then
+          <strong>Spin the wheel</strong>, and type the options or choose people ("who buys
+          chai"). On a poll, tap <strong>Pick for us</strong>, or <strong>Break the tie</strong>
+          when it is tied. Mana picks one at random and every phone checks the result, so everyone
+          sees the same winner; a result that was changed shows <em>Doesn't match</em>. You can
+          add a stake, and Mana can draft an expense for the picked person that is recorded only
+          when someone confirms it. Fair, not magic: a changed app could spin again before
+          sending, so Mana sends the first spin at once.</li>
         </ul>
 
-        <h2 id="money">10. Money and plans</h2>
+        <h2 id="moments">10. Weekly rewind, time capsules and Campfire</h2>
+        <ul>
+          <li><strong>Weekly rewind:</strong> on Sunday evening, a space that had a few good
+          moments that week gets a short story: the week in pictures, the most loved message,
+          plans, decisions, safe arrivals, touches and money squared up. Tap
+          <strong>Watch</strong>, or <strong>Hide for this week</strong>. Your phone makes it from
+          what you can already see there; nothing is sent or stored on the server. Earlier weeks
+          stay in the space menu under <strong>Weekly rewind</strong>. A quiet week simply has
+          none, and it never counts, compares or ranks people.</li>
+          <li><strong>Time capsules:</strong> in the space menu, open <strong>Capsules</strong> and
+          tap <strong>New capsule</strong>. Name it, pick when it opens (up to 25 years ahead), and
+          choose <strong>Everyone at once</strong> to open on every phone at the same moment, or
+          leave it off so each phone opens at that time in its own time zone, like New Year.
+          Everyone can then add notes, photos and voice notes until it opens. What is inside stays
+          sealed until then, even for the person who added it; you can still remove your own
+          additions before it opens. When the moment comes, the capsule opens with everything
+          everyone added, and you can play it as a story. Like "when" messages, the seal is kept
+          by the app, not by encryption: everything is end-to-end encrypted and delivered at
+          once.</li>
+          <li id="campfire"><strong>Campfire:</strong> drop-in voice rooms. When someone else has
+          the same space open, a small flame appears at the top of the conversation; tap it to
+          talk, no ringing. It is audio only, for up to about six people, and goes straight from
+          phone to phone, end-to-end encrypted. Nothing is recorded and nothing is saved. Campfire
+          works on phones and in the web app; on Windows and Linux the flame shows, but you can't
+          join from there.</li>
+        </ul>
+        <p>Campfire is off until the server's owner switches it on
+        (<code>MANA_CAMPFIRE_ENABLED</code>). While it is on, people in a space can see who has
+        that space open on screen, and the server can see that too, but never who joins a call or
+        what is said. Calls connect between phones on the same Wi-Fi or the same tailnet; across
+        other networks they need a STUN or TURN server set up by the server's owner. When a phone
+        cannot be reached, Mana says so.</p>
+
+        <h2 id="money">11. Money and plans</h2>
         <ul>
           <li><strong>Expenses:</strong> split equally, by percentage, by shares or by exact
           amounts. Add the date, a receipt photo and who shares the cost. Mana suggests the fewest
@@ -259,7 +327,7 @@
         <p>The server cannot see amounts, categories or list items. It only stores locked
         entries.</p>
 
-        <h2 id="safety">11. Safety and location</h2>
+        <h2 id="safety">12. Safety and location</h2>
         <ul>
           <li><strong>Walk with me:</strong> in <strong>Now</strong>, start a journey, say where you
           are going and when you expect to arrive, and choose who can follow. Tap
@@ -280,7 +348,7 @@
         <p>Nobody can turn on your location, camera or microphone for you, and ignoring a request
         never shares anything.</p>
 
-        <h2 id="servers">12. More than one server</h2>
+        <h2 id="servers">13. More than one server</h2>
         <p>You can use Mana with several servers on one device, for example your own family's server
         and a relative's. Each server is a separate account with its own keys, spaces and messages,
         and nothing links them. Add one from settings with <strong>Add another server</strong>. Once
@@ -290,7 +358,7 @@
         <strong>Add server and join</strong>. Check the address before you agree. Set up a recovery
         code for each server: they are separate accounts.</p>
 
-        <h2 id="phones">13. A new phone, or a lost one</h2>
+        <h2 id="phones">14. A new phone, or a lost one</h2>
         <h3>While you still have the old phone</h3>
         <ol class="steps">
           <li>On the old phone, open <strong>You</strong>, then <strong>Your devices</strong>, and
@@ -311,7 +379,7 @@
         <p>Without a recovery code and without another device, nobody can get your account back, not
         even the server owner. That is the price of real privacy.</p>
 
-        <h2 id="manage">14. Managing spaces</h2>
+        <h2 id="manage">15. Managing spaces</h2>
         <ul>
           <li><strong>Leave</strong> any space at any time. Nobody has to approve it.</li>
           <li>The person who created a space can <strong>remove</strong> a member. The space switches
@@ -330,7 +398,7 @@
           removes your recovery key and backup from the server.</li>
         </ul>
 
-        <h2 id="trouble">15. Troubleshooting</h2>
+        <h2 id="trouble">16. Troubleshooting</h2>
         <div class="table-wrap"><table>
           <thead><tr><th scope="col">You see</th><th scope="col">What to do</th></tr></thead>
           <tbody>
@@ -353,6 +421,14 @@
             <tr><td>"The server showed a different device list"</td><td>Mana kept the list it had
             already checked, so nothing new is trusted. Tell that person and your server's
             owner.</td></tr>
+            <tr><td>A "Home network" chip in Chats</td><td>Your server's usual address cannot be
+            reached, so Mana is talking to it over your home Wi-Fi. Everything still works except
+            account changes. It goes back by itself when the internet returns.</td></tr>
+            <tr><td>No Campfire flame</td><td>The flame shows only when someone else has the space
+            open at the same time, and only if the server's owner switched Campfire on.</td></tr>
+            <tr><td>"Couldn't reach someone's phone from this network"</td><td>Campfire calls connect
+            on the same Wi-Fi or tailnet. Across other networks, ask the server's owner to set up
+            STUN or TURN.</td></tr>
             <tr><td>Web app: my spaces are gone</td><td>The browser's data for the site was cleared.
             Restore with your recovery code, or link from another device.</td></tr>
           </tbody>
