@@ -7,8 +7,8 @@
   var BASE = "https://github.com/EdgeAdaptics/mana-spaces/releases/download/v" + VERSION + "/";
   var FREE_APP = "https://karguzedge.tail25a227.ts.net/app/";
   var FILES = {
-    arm64: { name: "mana-" + VERSION + "-android-arm64.apk", size: "about 22 MB" },
-    armv7: { name: "mana-" + VERSION + "-android-armv7.apk", size: "about 20 MB" },
+    arm64: { name: "mana-" + VERSION + "-android-arm64.apk", size: "about 21 MB" },
+    armv7: { name: "mana-" + VERSION + "-android-armv7.apk", size: "about 19 MB" },
     windows: { name: "mana-" + VERSION + "-windows-x64.zip" },
     linux: { name: "mana-" + VERSION + "-linux-x64.tar.gz" }
   };
