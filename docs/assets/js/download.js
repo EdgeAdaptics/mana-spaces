@@ -107,6 +107,9 @@
     parts.push(more);
     box.replaceChildren.apply(box, parts);
     box.hidden = false;
+    // One clear choice: the detected download replaces the generic buttons.
+    var generic = document.querySelector("[data-generic-actions]");
+    if (generic) generic.hidden = true;
   }
 
   if (!Element.prototype.replaceChildren || !Element.prototype.append) return;
