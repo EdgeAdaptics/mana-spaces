@@ -27,7 +27,7 @@ own, walk-with-me journeys and safety timers, polls and kind challenges, shared 
 Everything is encrypted on your device before it leaves, and it runs on a server you choose,
 often a small computer at home.
 
-> **Private alpha.** Mana is free to use and in active development. Its encryption design is
+> **Public beta.** Mana is free to use and in active development. Its encryption design is
 > awaiting an independent security review, so please do not rely on it yet for information that
 > would put anyone at risk.
 
@@ -103,7 +103,7 @@ Step-by-step instructions for each platform are on the
 
 Each family or group uses its own server. A Raspberry Pi 4 or 5, an old laptop or a small edge box
 is plenty, and with Tailscale Funnel or a Cloudflare Tunnel it needs no router changes. During
-the alpha the server package is shared with invited hosts: write to
+the beta the server package is shared with invited hosts: write to
 [karguz609@gmail.com](mailto:karguz609@gmail.com?subject=Mana%20server%20access). See the
 [host guide](https://edgeadaptics.github.io/mana-spaces/host.html).
 
