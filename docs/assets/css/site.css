@@ -444,6 +444,11 @@ td { color: #d7d2ec; }
 .dl h3 { margin: 0 0 4px; font-size: 18px; }
 .dl p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
 .dl code { font-size: 13px; }
+.for-you { margin-top: 22px; padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+.for-you[hidden] { display: none; }
+.for-you .eyebrow { margin: 0 0 12px; }
+.for-you .btn.primary { font-size: 17px; padding: 15px 22px; }
+.for-you p.small { margin: 12px 0 0; font-size: 14.5px; }
 
 /* Footer */
 footer.site { border-top: 1px solid var(--line); padding: 60px 0 40px; margin-top: 40px; background: linear-gradient(180deg, transparent, rgba(109, 74, 255, .05)); }

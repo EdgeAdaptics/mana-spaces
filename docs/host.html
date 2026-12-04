@@ -85,6 +85,7 @@
           <li><a href="#backups">Backups and moving</a></li>
           <li><a href="#limits">Storage and limits</a></li>
           <li><a href="#operator">Operator page</a></li>
+          <li><a href="#device-trust">Device trust</a></li>
           <li><a href="#update">Updating</a></li>
           <li><a href="#responsibility">Your responsibilities</a></li>
         </ol>
@@ -113,6 +114,10 @@
           <code>http://&lt;the computer's local address&gt;:8080</code> in the app. Plain
           <code>http://</code> is accepted only for home-network addresses, and the app marks the
           connection as not encrypted in transit. Your content is still end-to-end encrypted.</li>
+          <li>Tell the server its home address and it also answers over <code>https://</code> on
+          port 8443, with a certificate from its own certificate authority. Phones that already
+          know the server over its public address use that when the home internet is down, so the
+          home connection is encrypted too.</li>
         </ol>
 
         <h2 id="reach">Reach it from anywhere</h2>
@@ -207,8 +212,42 @@ sudo tailscale funnel --bg 8080</code></pre>
 
         <h2 id="operator">Operator page</h2>
         <p>Set an admin token and open the operator page. It shows health, storage, counts and
-        backups, runs a backup on demand, and manages sign-up codes. It never shows anyone's content,
-        names, or who is in which space.</p>
+        backups, runs a backup on demand, and manages sign-up codes.</p>
+        <p>The <strong>Accounts</strong> tab lists the accounts on your server with their devices,
+        when they were last active, how many spaces they are in and how much they store. From an
+        account you can suspend it (it is signed out everywhere and the app tells its owner), lift
+        the suspension, revoke a lost device, or delete the account. The <strong>Usage</strong> tab
+        charts active and new accounts, items written and bytes uploaded per day. Supervised
+        children's accounts are listed with their guardians, age group and end date, and you can
+        end a supervision if it is misused.</p>
+        <p>That is all an operator can see: accounts, devices, activity times and storage amounts.
+        Messages, photos, names, space names and who said what are encrypted on members' phones,
+        so nothing on the server can show them. Use suspension and deletion sparingly, and tell
+        your members what you can see.</p>
+
+        <h2 id="device-trust">Device trust</h2>
+        <p>From 0.9 each device keeps a second key that it uses to sign every request, so a copied
+        sign-in is worthless. On Android the key lives in the phone's secure hardware and Android
+        vouches for it, which lets the operator page show each device's trust level: a verified
+        phone (genuine hardware, locked bootloader, the genuine Mana app), an unverified one
+        (rooted or custom system), the web app, or a computer. No hardware identifiers are ever
+        requested or stored. The device trust setting decides what to do with that:</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Setting</th><th scope="col">What happens</th></tr></thead>
+          <tbody>
+            <tr><td><strong>record</strong> (default)</td><td>Show trust levels and refuse nobody.
+            Devices on older apps keep working.</td></tr>
+            <tr><td><strong>require-bound</strong></td><td>Every device must have such a key. Apps
+            from 0.9 add one when they next sign in; older apps stop working until they are
+            updated.</td></tr>
+            <tr><td><strong>require-hardware</strong></td><td>New devices must be verified phones.
+            Devices already on the server stay and are listed for you. The web app and the
+            computer apps are refused unless you allow them too.</td></tr>
+          </tbody>
+        </table></div>
+        <p>The server also keeps its own certificate authority for this and for home-network
+        https. Copy its folder together with the server's identity key when you move to a new
+        computer; the operator guide has the details.</p>
 
         <h2 id="update">Updating</h2>
         <p>Take a backup, install the new server package with the same installer, and it rebuilds and

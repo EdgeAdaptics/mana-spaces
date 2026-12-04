@@ -88,6 +88,7 @@
           <li><a href="#servers">More than one server</a></li>
           <li><a href="#phones">A new or lost phone</a></li>
           <li><a href="#manage">Managing spaces</a></li>
+          <li><a href="#family">Family</a></li>
           <li><a href="#trouble">Troubleshooting</a></li>
         </ol>
       </aside>
@@ -116,16 +117,19 @@
           server; you can also add one yourself, or switch the fallback off.</li>
           <li><strong>What it cannot do:</strong> account changes such as adding or removing a
           device, recovery, backup or invites wait for the internet connection. The web app cannot
-          use the home network, because browsers block plain <code>http://</code> from a secure
-          page; the phone and computer apps can.</li>
+          use the home network; the phone and computer apps can.</li>
           <li><strong>Show when I'm home</strong> (off unless you turn it on, space by space):
           while Mana is open and reaches the server over your home Wi-Fi, it lets that space know
           you are home. When everyone there who turned it on is home, the space shows
           <em>Everyone's home</em>. Nobody is ever shown as away, and the note fades within about
           an hour once the app is closed.</li>
         </ul>
-        <p>On the home network the connection itself is plain <code>http://</code>, but everything
-        you share stays end-to-end encrypted.</p>
+        <p>From 0.9, a server that knows its home address also offers it over <code>https://</code>
+        on port 8443, with a certificate from the server's own certificate authority. Your phone
+        learned that authority earlier over the public address and trusts nothing else there, so
+        the home connection is encrypted too and a look-alike network cannot listen in. Servers
+        that turn this off, and apps older than 0.9, use plain <code>http://</code> on the home
+        network. Either way, everything you share stays end-to-end encrypted.</p>
 
         <h2 id="account">2. Create your account</h2>
         <ol class="steps">
@@ -137,7 +141,9 @@
         keeps them in its secure storage. Nobody else, not even the server owner, ever gets
         them.</p>
         <p>Most servers are invite-only. If you joined through an invite link, nothing else is
-        needed. Otherwise, ask the server's owner for a <strong>sign-up code</strong>.</p>
+        needed. Otherwise, ask the server's owner for a <strong>sign-up code</strong>. Setting up
+        a child's phone? Tap <strong>I was given a family code</strong> instead (see
+        <a href="#family">Family</a>).</p>
 
         <h2 id="recovery">3. Save your recovery code (do this now)</h2>
         <p>Because only your devices hold your keys, losing every one of them would normally mean
@@ -223,6 +229,31 @@
         <p>Status, location and battery start with nobody chosen. Mana shares nothing until you pick
         people, and every share ends on its own. SOS and safety alerts always go to everyone in the
         space.</p>
+        <p id="operator-sees"><strong>What the server's operator can see.</strong> Whoever runs your
+        server can see the accounts on it (usernames, when each was created and last active), each
+        account's devices and when they were last seen, how many spaces it is in and how many
+        people are in them, and how much it stores (counts of items and bytes of attachments),
+        plus daily charts of activity across the server. They cannot see your messages, photos, voice notes, names,
+        the names of your spaces, or who said what to whom: all of that is encrypted on your phone
+        before it leaves. An operator can suspend or delete an account on their server, or remove
+        a lost device. If your account is suspended, Mana tells you so and deletes nothing on your
+        phone.</p>
+        <p id="device-trust"><strong>What your phone tells the server about itself.</strong> When
+        you sign in, Mana creates a key that stays inside your phone's secure hardware, and Android
+        vouches for it. Every request to the server is signed with that key, so a copied sign-in is
+        useless without your phone. It also lets the server's operator see whether each device is
+        a <strong>verified phone</strong>: the key is in secure hardware, the phone's system is the
+        one it shipped with (bootloader locked, verified boot) and the app is the genuine Mana app.
+        The server keeps only that verdict, the security level and the phone's Android version and
+        security patch level. It never asks for or stores hardware identifiers such as the IMEI,
+        serial number or Android ID. A rooted phone or one with a custom system still works, but
+        shows as not verified, and an operator may choose to accept only verified phones. The web
+        app and the computer apps also get such a key, kept by the browser or the app.</p>
+        <p id="supervision"><strong>Children's accounts.</strong> For a supervised account the
+        server knows, and its operator can see, who the guardians are, the age group and the date
+        supervision ends. It also keeps the rules a guardian signed and records each request and
+        whether a guardian said yes or no. It never learns what the child says or shares, who
+        they talk to inside a space, or how long they use Mana. See <a href="#family">Family</a>.</p>
 
         <h2 id="media">8. Photos, voice notes and sharing</h2>
       <p><strong>Nothing leaves Mana.</strong> Photos, videos and voice notes cannot be saved
@@ -398,7 +429,60 @@
           removes your recovery key and backup from the server.</li>
         </ul>
 
-        <h2 id="trouble">16. Troubleshooting</h2>
+        <h2 id="family">16. Family: children's accounts</h2>
+        <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 4.2L2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17h.01"/></svg><p><strong>Private alpha only.</strong> Supervised
+        accounts are being tried with a few families. They need a child-safety and legal review
+        before they are offered in any public release.</p></div>
+        <p>A parent or another guardian can help look after a child's Mana account. Guardians
+        decide <strong>who</strong> the child can be with and <strong>when</strong> Mana is open.
+        They never read the child's messages or see their photos, and neither can the server.</p>
+        <h3>Setting it up</h3>
+        <ol class="steps">
+          <li>On your phone, open <strong>You</strong>, then <strong>Family</strong>, and tap
+          <strong>Add a child</strong>. Enter their name (it stays on your phone) and their birth
+          month and year (also only on your phone; the server gets just the date supervision
+          ends).</li>
+          <li>Pick the starting rules for their age: under 13, 13 to 15, or 16 to 17. You can
+          change any rule later.</li>
+          <li>Tap <strong>Make a family code</strong>. On your child's phone, open Mana, tap
+          <strong>I was given a family code</strong>, and scan or type it. The code works once,
+          for a day, and also works on invite-only servers.</li>
+          <li>Compare safety codes with your child, so you both know it is really their phone.</li>
+        </ol>
+        <p>Another parent or grandparent can help too: <strong>Add another guardian</strong> with
+        their Mana username. A child can have up to four guardians.</p>
+        <h3>What guardians decide</h3>
+        <ul>
+          <li><strong>Who:</strong> whether joining a space, making an invite link or adding a
+          device needs a guardian's yes, and whether Campfire is on, off or only in spaces with a
+          guardian. The server enforces these, so a new phone or a reinstall does not get around
+          them.</li>
+          <li><strong>When:</strong> a daily time in Mana and a bedtime, with a gentle warning
+          before each. Your child can <strong>Ask for more time</strong>, and you can give 15, 30
+          or 60 minutes, or until bedtime.</li>
+          <li><strong>How:</strong> whether links open, open after a warning, or stay plain text,
+          and whether keyboard GIFs and stickers are on.</li>
+        </ul>
+        <p>In <strong>Family</strong> you see the requests waiting for you, the spaces your child
+        is in (a space you are not in shows only its members and who invited your child), their
+        devices, and how long they used Mana each day over the last 14 days. That time is counted
+        on the child's phone and sent to guardians end-to-end encrypted.</p>
+        <h3>What the child sees</h3>
+        <ul>
+          <li><strong>Everything.</strong> In <strong>You</strong>, <strong>Supervision</strong>
+          shows who looks after the account and until when, every rule in plain words, each change
+          and each answer to their requests.</li>
+          <li><strong>Ways out always work.</strong> Leaving a space, blocking, reporting,
+          <strong>Get help</strong> (free helplines) and reaching their guardians work even at
+          bedtime or when time is up.</li>
+          <li>Other people see a <strong>Supervised</strong> mark next to the child's name, so
+          adults know they are talking to a child.</li>
+        </ul>
+        <p>Supervision ends on the date set when it began, at the latest when the child turns 18,
+        and the account becomes fully theirs. A guardian can end it earlier; the child keeps their
+        account and spaces.</p>
+
+        <h2 id="trouble">17. Troubleshooting</h2>
         <div class="table-wrap"><table>
           <thead><tr><th scope="col">You see</th><th scope="col">What to do</th></tr></thead>
           <tbody>
@@ -429,6 +513,14 @@
             <tr><td>"Couldn't reach someone's phone from this network"</td><td>Campfire calls connect
             on the same Wi-Fi or tailnet. Across other networks, ask the server's owner to set up
             STUN or TURN.</td></tr>
+            <tr><td>"Your account was suspended by this server's operator"</td><td>The person who runs
+            the server paused your account. Nothing on your phone was deleted. Ask them about it,
+            then check again.</td></tr>
+            <tr><td>"Waiting for a grown-up to approve"</td><td>This is a supervised account. A
+            guardian approves the request in <strong>Family</strong> on their phone; then tap
+            <strong>Check again</strong>.</td></tr>
+            <tr><td>Android says "App not installed"</td><td>The phone may be an older 32-bit one.
+            Install the <a href="download.html#android">armv7 file</a> instead.</td></tr>
             <tr><td>Web app: my spaces are gone</td><td>The browser's data for the site was cleared.
             Restore with your recovery code, or link from another device.</td></tr>
           </tbody>
