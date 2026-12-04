@@ -3,11 +3,12 @@
 "use strict";
 
 (function () {
-  var VERSION = "0.9.0-alpha.1";
+  var VERSION = "1.0.0";
   var BASE = "https://github.com/EdgeAdaptics/mana-spaces/releases/download/v" + VERSION + "/";
+  var FREE_APP = "https://karguzedge.tail25a227.ts.net/app/";
   var FILES = {
-    arm64: { name: "mana-" + VERSION + "-android-arm64.apk", size: "about 21 MB" },
-    armv7: { name: "mana-" + VERSION + "-android-armv7.apk", size: "about 19 MB" },
+    arm64: { name: "mana-" + VERSION + "-android-arm64.apk", size: "about 22 MB" },
+    armv7: { name: "mana-" + VERSION + "-android-armv7.apk", size: "about 20 MB" },
     windows: { name: "mana-" + VERSION + "-windows-x64.zip" },
     linux: { name: "mana-" + VERSION + "-linux-x64.tar.gz" }
   };
@@ -80,7 +81,7 @@
         ? "Mana is made for phones: on a TV it installs, but needs a remote with a mouse " +
           "pointer or a keyboard in places."
         : "After downloading, open the file and allow installs from your browser when " +
-          "Android asks. Updating from 0.8? This file installs over it and keeps your data."));
+          "Android asks. Updating an earlier Mana? This file installs over it and keeps your data."));
     } else if (d.os === "windows" || d.os === "linux") {
       var name = d.os === "windows" ? "Windows" : "Linux";
       parts.push(el("p", "eyebrow", d.os === "windows" ? "For this Windows PC" : "For this Linux computer"));
@@ -92,13 +93,14 @@
       parts.push(el("p", "eyebrow", "For this iPhone or iPad"));
       parts.push(primary("Use the web app", "#iphone"));
       parts.push(el("p", "muted small", "In Safari, open your server's address followed by " +
-        "/app/, then tap Share and Add to Home Screen. Mana then opens like an app and can " +
-        "send notifications. Your invite link takes you there too."));
+        "/app/ (for the Mana free server, " + FREE_APP + "), then tap Share and Add to Home " +
+        "Screen. Mana then opens like an app and can send notifications. Your invite link " +
+        "takes you there too."));
     } else {
       parts.push(el("p", "eyebrow", "For this device"));
       parts.push(primary("Use Mana in the browser", "#browser"));
       parts.push(el("p", "muted small", "Open your server's address followed by /app/ in " +
-        "Chrome, Edge, Firefox or Safari."));
+        "Chrome, Edge, Firefox or Safari. For the Mana free server: " + FREE_APP));
     }
     var more = el("p", "muted small");
     more.append("Another device? ", link("All downloads", "#android"), " are below.");

@@ -78,6 +78,8 @@
           <li><a href="#choices">Your choices</a></li>
           <li><a href="#limits">Honest limits</a></li>
           <li><a href="#policy">Privacy policy</a></li>
+          <li><a href="#free-server">The Mana free server</a></li>
+          <li><a href="#rights">Your rights</a></li>
           <li><a href="#operators">For server operators</a></li>
         </ol>
       </aside>
@@ -130,6 +132,9 @@
               Mana)</li>
               <li>When locked items are sent, and roughly how large they are</li>
               <li>The due time of a safety timer, never its message</li>
+              <li>The days each account was active (the day only, never times or what was
+              done)</li>
+              <li>If you turn on notifications, your device's push address</li>
               <li>The network address your device connects from</li>
             </ul>
           </div>
@@ -150,9 +155,10 @@
         </ul>
 
         <h2 id="limits">Honest limits</h2>
-        <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 4.2L2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17h.01"/></svg><p><strong>Mana is in private alpha.</strong> Its encryption
-        design is awaiting an independent security review. Until that review is done, please do not
-        rely on Mana for information that would put anyone at risk.</p></div>
+        <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 4.2L2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17h.01"/></svg><p><strong>Mana is in public beta.</strong> Its encryption
+        design is awaiting an independent security review, which is under way and is the next step
+        before we drop the word "beta". Until that review is done, please do not rely on Mana for
+        information that would put anyone at risk.</p></div>
         <ul>
           <li>People you share with can take screenshots or copy what they see. Mana cannot prevent
           that.</li>
@@ -166,36 +172,142 @@
         <h2 id="policy">Privacy policy</h2>
         <p><em>Last updated 4 December 2026.</em></p>
         <h3>Who we are</h3>
-        <p>Mana Spaces is made by Karguz (EdgeAdaptics). Contact:
-        <a href="mailto:karguz609@gmail.com">karguz609@gmail.com</a>.</p>
+        <p>Mana Spaces is made by Karguz (EdgeAdaptics), "the Mana team" or "we" on this page.
+        Contact: <a href="mailto:karguz609@gmail.com">karguz609@gmail.com</a>.</p>
         <h3>Who controls your data</h3>
-        <p>Mana is self-hosted. Each server is run by an operator, usually someone in your family or
-        circle, and that operator is the controller of the information their server holds. We do not
-        run your server and we do not receive your data. If you have a question about information on
-        a server, ask the person who runs it.</p>
+        <p>It depends on the server you choose when you open Mana:</p>
+        <ul>
+          <li><strong>Mana free server.</strong> We run it, so for accounts on it we are
+          responsible for the information it holds (its "data fiduciary" under India's Digital
+          Personal Data Protection Act, 2023). The details are <a href="#free-server">below</a>.</li>
+          <li><strong>Your own server.</strong> A server you or someone in your circle runs is
+          controlled by that operator, not by us. We do not receive its data. If you have a
+          question about information on it, ask the person who runs it.</li>
+        </ul>
         <h3>What the apps collect</h3>
-        <p>The apps send nothing to us. They talk only to the servers you add. They contain no
-        analytics, advertising or crash-reporting services. On Android, the QR scanner reads codes
-        with Google's barcode library on the phone itself; Mana builds leave out the part of that
-        library that reports usage to Google, so nothing about your scans leaves the phone. Link previews, when you turn them on and
-        tap one, are fetched by your own device from the website concerned, which then sees your IP
-        address.</p>
+        <p>The apps talk only to the servers you choose; if you choose the Mana free server, that
+        is us. They contain no analytics, advertising or crash-reporting services. To show the
+        server choices, the app may read a small list (<code>servers.json</code>) from this
+        website, which sends nothing about you. On Android, the QR scanner reads codes with
+        Google's barcode library on the phone itself; Mana builds leave out the part of that
+        library that reports usage to Google, so nothing about your scans leaves the phone. Link
+        previews, when you turn them on and tap one, are fetched by your own device from the
+        website concerned, which then sees your IP address.</p>
         <h3>What a server stores</h3>
-        <p>Encrypted content it cannot read, and the routing information listed above. Locations are
-        deleted from the server a day after a share ends. Deleting a space removes its locked
-        content and files from the server. Deleting your account removes your recovery key and
-        backup and leaves every space.</p>
+        <p>Encrypted content it cannot read, and the routing information listed
+        <a href="#sees">above</a>. Locations are deleted from the server a day after a share ends.
+        Deleting a space removes its locked content and files from the server. Deleting your
+        account is covered in <a href="delete-account.html">Delete your account</a>.</p>
         <h3>This website</h3>
         <p>This website is hosted on GitHub Pages. It sets no cookies and uses no analytics, fonts or
         scripts from other sites. GitHub may log visitors' IP addresses for security, as described in
         GitHub's own privacy statement.</p>
-        <h3>Children</h3>
-        <p>Mana is meant for families, and parents or guardians decide whether a child uses it on a
-        server they trust. We do not knowingly collect any information from children, or from anyone
-        else.</p>
         <h3>Changes</h3>
         <p>If this policy changes, we will update this page and the date above. Significant changes
-        will also be noted in the release notes.</p>
+        will also be noted in the release notes, and, for the Mana free server, shown in the app
+        or sent to you before they take effect.</p>
+
+        <h2 id="free-server">The Mana free server</h2>
+        <p>The Mana free server is the server preselected in the app. It is run by the Mana team
+        and is free while Mana is in beta. Its <a href="terms.html">terms of use</a> are on this
+        site.</p>
+        <h3>Where it is</h3>
+        <p>The server, its database, its files and its backups are on a computer we run in
+        India. Apps reach it at <code>karguzedge.tail25a227.ts.net</code> through Tailscale
+        Funnel, a relay service from Tailscale; the https connection is encrypted all the way to
+        our server, so the relay passes it along without reading it.</p>
+        <h3>What it stores</h3>
+        <ul>
+          <li><strong>Your account:</strong> your username (handle) on the server, when the
+          account was created and when it was last active. Your name is encrypted and the server
+          cannot read it.</li>
+          <li><strong>Your devices:</strong> each device's public keys, when it was added and last
+          seen, and its trust level. For Android phones that includes a summary of Android's
+          attestation: whether the key is in secure hardware and at what security level, whether
+          the bootloader is locked and the system verified, whether the app is the genuine Mana
+          app, the Android version and security patch level, and the attestation certificate's
+          serial number, used only to check Google's revocation list. Never the IMEI, serial
+          number, Android ID, or the phone's brand or model.</li>
+          <li><strong>Spaces:</strong> which spaces exist, their type, who is in each, and who
+          created them. Names and pictures of spaces are encrypted.</li>
+          <li><strong>Encrypted content:</strong> what you share, locked on your device before it
+          is sent, with when it was sent and roughly how large it is. We cannot read it. If you
+          turn on encrypted backup, the backup is stored the same way, together with your
+          recovery key record.</li>
+          <li><strong>Activity days:</strong> one entry for each day on which an account used the
+          server (the day only, not times or what was done), for the operator page's daily-active
+          chart. These are deleted after 92 days.</li>
+          <li><strong>Family:</strong> for a supervised account, its guardians, age band, the date
+          supervision ends, the rules the server enforces, the rules a guardian signed, and each
+          request and answer. Never what the child says or shares, who they talk to inside a
+          space, or how long they use Mana. When supervision ends, these records are removed, and
+          the last entry is deleted 30 days later.</li>
+          <li><strong>Notifications:</strong> if you turn them on, your device's push address. On
+          Android, notifications go through Google's push service (Firebase Cloud Messaging), or
+          through ntfy if you chose it; on the web, through your browser's push service. A
+          notification only says there is new activity, never who, what or which space.</li>
+          <li><strong>Safety timers:</strong> the due time of a timer, never its message.</li>
+          <li><strong>Connection details:</strong> the network address a device connects from,
+          which can appear in the server's logs. Logs are used only to run and protect the server
+          and are not shared.</li>
+        </ul>
+        <p>On the operator page we see the accounts on the server with their devices and trust
+        levels, when each was last active, how many spaces each is in and how many people are in
+        them, how much each stores (counts of items and bytes), daily activity charts, and which
+        accounts are supervised. We never see messages, photos, voice notes, names, the names of
+        spaces, or who said what to whom. We use this information only to run the server: to
+        deliver what you share, keep it secure, stop abuse and plan capacity. We do not sell it,
+        use it for advertising, or share it with anyone, except where Indian law requires us
+        to.</p>
+        <h3>How long we keep it</h3>
+        <ul>
+          <li>Your account information is kept while you have an account.</li>
+          <li>Live locations are deleted a day after a share ends, and some short-lived items
+          sooner, as the app asks.</li>
+          <li>Activity days: 92 days. Ended supervisions: 30 days.</li>
+          <li>Deleting a space removes its locked content and files from the server.</li>
+          <li>When you delete your account, it is removed from the server at once, as described
+          on <a href="delete-account.html">Delete your account</a>. Encrypted items you posted
+          stay, still unreadable, in the spaces you were in until those spaces are deleted, so
+          other people's history still makes sense.</li>
+        </ul>
+        <h3>Backups</h3>
+        <p>We take a backup of the server every night so a hardware failure does not lose your
+        spaces. Backups hold the same information as the server (encrypted content plus the
+        details listed above), stay on our own computers in India, and are replaced on a
+        rolling basis, so anything deleted from the server is gone from backups within about two
+        weeks.</p>
+        <h3>Children and Family</h3>
+        <p>Under India's DPDP Act, a child is anyone under 18. On the Mana free server, a child's
+        account is meant to be set up by a parent or guardian with a family code from
+        <strong>You</strong>, <strong>Family</strong>; making that code and setting up the
+        account is how the guardian agrees to the child using Mana. If you are under 18, please
+        ask a parent or guardian to set up your account. We do not track children's behaviour,
+        build profiles of them or show them ads, and nobody, including us and their guardians,
+        can read what they share. A guardian can ask us about, correct or delete their child's
+        information using the contacts below.</p>
+
+        <h2 id="rights">Your rights</h2>
+        <p>Whichever server you use, you can see, export and delete your own data in the app. For
+        the Mana free server, under the Digital Personal Data Protection Act, 2023, you also have
+        the right to:</p>
+        <ul>
+          <li><strong>Access</strong> a summary of the personal data we hold about you and how we
+          use it.</li>
+          <li><strong>Correct or update</strong> it.</li>
+          <li><strong>Erase</strong> it: delete your account in the app, or ask us (see
+          <a href="delete-account.html">Delete your account</a>).</li>
+          <li><strong>Withdraw consent</strong> at any time, by deleting your account.</li>
+          <li><strong>Nominate</strong> someone to exercise these rights for you if you die or
+          cannot act yourself.</li>
+          <li><strong>Raise a grievance</strong> with us, and if you are not satisfied with our
+          answer, with the Data Protection Board of India.</li>
+        </ul>
+        <p>To use any of these, or for any privacy question or complaint, write to our grievance
+        contact at <a href="mailto:karguz609@gmail.com?subject=Mana%20privacy%20request">karguz609@gmail.com</a>.
+        Because we never see your content and you have no password, we will confirm a request
+        comes from you by asking you to do something only you can, such as signing in to your
+        account in the app. We aim to answer within 30 days.</p>
 
         <h2 id="operators">For server operators</h2>
         <p>When you run a Mana server for other people, you hold the routing information listed
@@ -240,6 +352,8 @@
           <ul>
             <li><a href="about.html">About</a></li>
             <li><a href="privacy.html#policy">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+            <li><a href="delete-account.html">Delete account</a></li>
             <li><a href="https://github.com/EdgeAdaptics/mana-spaces/blob/main/SECURITY.md">Security</a></li>
             <li><a href="about.html#licence">Licence</a></li>
             <li><a href="https://edgeadaptics.github.io/">EdgeAdaptics</a></li>

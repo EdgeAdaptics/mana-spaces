@@ -64,20 +64,20 @@
     <div class="wrap page-head">
       <p class="eyebrow">Download</p>
       <h1>Get <span class="grad">Mana</span></h1>
-      <p class="lead">Install Mana on every device you use, then connect it to your family's
-      server. Every official build is published on GitHub with a checksum, so you can check that
+      <p class="lead">Install Mana on every device you use, then sign up on the Mana free server
+      or connect to your family's own. Every official build is published on GitHub with a checksum, so you can check that
       what you install is exactly what we released. The current release is
-      <strong>v0.9.0-alpha.1</strong>.</p>
+      <strong>v1.0.0</strong>, the public beta.</p>
       <div class="for-you" id="for-you" data-for-you hidden aria-live="polite"></div>
       <div class="actions">
         <a class="btn primary" href="https://github.com/EdgeAdaptics/mana-spaces/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Latest release</a>
         <a class="btn" href="guide.html">Getting started<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="dl-grid">
-        <a class="dl" href="#android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><div><h3>Android</h3><p>Android 7 or newer. One file for most phones, one for older phones and most Android TVs.</p><code>mana-0.9.0-alpha.1-android-arm64.apk</code><br><code>mana-0.9.0-alpha.1-android-armv7.apk</code></div></a>
-        <a class="dl" href="#iphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3.5"/><path d="M10 5.5h4"/></svg><div><h3>iPhone and iPad</h3><p>The web app from Safari today. The app to sideload comes in a later release.</p><code>your server/app/</code></div></a>
-        <a class="dl" href="#windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4"/></svg><div><h3>Windows</h3><p>Windows 10 and 11, 64-bit.</p><code>mana-0.9.0-alpha.1-windows-x64.zip</code></div></a>
-        <a class="dl" href="#linux"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9.5l3 2.5-3 2.5M13 15h4"/></svg><div><h3>Linux</h3><p>Ubuntu 22.04, Debian 12 or newer, 64-bit.</p><code>mana-0.9.0-alpha.1-linux-x64.tar.gz</code></div></a>
+        <a class="dl" href="#android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><div><h3>Android</h3><p>Android 7 or newer. One file for most phones, one for older phones and most Android TVs.</p><code>mana-1.0.0-android-arm64.apk</code><br><code>mana-1.0.0-android-armv7.apk</code></div></a>
+        <a class="dl" href="#iphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3.5"/><path d="M10 5.5h4"/></svg><div><h3>iPhone and iPad</h3><p>The web app from Safari today. The app to sideload comes in a later release.</p><code>server address/app/</code></div></a>
+        <a class="dl" href="#windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4"/></svg><div><h3>Windows</h3><p>Windows 10 and 11, 64-bit.</p><code>mana-1.0.0-windows-x64.zip</code></div></a>
+        <a class="dl" href="#linux"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9.5l3 2.5-3 2.5M13 15h4"/></svg><div><h3>Linux</h3><p>Ubuntu 22.04, Debian 12 or newer, 64-bit.</p><code>mana-1.0.0-linux-x64.tar.gz</code></div></a>
       </div>
     </div>
 
@@ -96,26 +96,34 @@
       </aside>
       <div class="prose">
         <h2 id="before">Before you start</h2>
-        <p>Mana does not have one big central server. Each family or group uses its own, often a
-        small computer at someone's home. You will need that server's address, which looks like
-        <code>mana.example.net</code>. If someone invited you, their invite link already
-        contains it: open the link on your phone and it takes you through installing and joining.</p>
-        <div class="note info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8h.01"/></svg><p>Nobody hosting yet? One person in your circle can
+        <p>When you first open Mana, it asks which server to use:</p>
+        <ul>
+          <li><strong>Mana free server</strong> is already selected. It is hosted by the Mana
+          team and free while Mana is in beta. New to Mana? Keep it, sign up, and invite your
+          people. See its <a href="privacy.html#free-server">privacy policy</a> and
+          <a href="terms.html">terms</a>.</li>
+          <li><strong>My own server…</strong> is for families who run their own, often a small
+          computer at someone's home. You will need its address, which looks like
+          <code>mana.example.net</code>.</li>
+        </ul>
+        <p>If someone invited you, their invite link already says which server to use: open the
+        link on your phone and it takes you through installing and joining.</p>
+        <div class="note info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8h.01"/></svg><p>Want everything at home? One person in your circle can
         <a href="host.html">set up a server</a> in about half an hour on a Raspberry Pi or an old
         laptop.</p></div>
 
         <h2 id="android">Android</h2>
-        <p>From 0.9 the Android app comes as two smaller files. Pick the one for your phone:</p>
+        <p>The Android app comes as two files. Pick the one for your phone:</p>
         <div class="table-wrap"><table>
           <thead><tr><th scope="col">File</th><th scope="col">For</th></tr></thead>
           <tbody>
-            <tr><td><a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v0.9.0-alpha.1/mana-0.9.0-alpha.1-android-arm64.apk"><code>mana-0.9.0-alpha.1-android-arm64.apk</code></a><br>about 21 MB</td><td>Most phones and tablets (64-bit, from about 2017 on). Start
+            <tr><td><a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v1.0.0/mana-1.0.0-android-arm64.apk"><code>mana-1.0.0-android-arm64.apk</code></a><br>about 21 MB</td><td>Most phones and tablets (64-bit, from about 2017 on). Start
             with this one.</td></tr>
-            <tr><td><a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v0.9.0-alpha.1/mana-0.9.0-alpha.1-android-armv7.apk"><code>mana-0.9.0-alpha.1-android-armv7.apk</code></a><br>about 19 MB</td><td>Older 32-bit phones and most Android TVs. If the first file
+            <tr><td><a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v1.0.0/mana-1.0.0-android-armv7.apk"><code>mana-1.0.0-android-armv7.apk</code></a><br>about 19 MB</td><td>Older 32-bit phones and most Android TVs. If the first file
             says "App not installed", use this one.</td></tr>
           </tbody>
         </table></div>
-        <p>Updating from 0.8? On a 64-bit phone, take the arm64 file. It installs over the
+        <p>Updating an earlier Mana? On a 64-bit phone, take the arm64 file. It installs over the
         version you have and keeps your data.</p>
         <ol class="steps">
           <li>On your phone, tap the file for your phone above (or open the
@@ -139,7 +147,8 @@
         yourself comes in a later release.</p>
         <h3>Option 1: the web app (recommended)</h3>
         <ol class="steps">
-          <li>In Safari, open your server's address followed by <code>/app/</code>, for example
+          <li>In Safari, open your server's address followed by <code>/app/</code>. For the Mana
+          free server that is <code>https://karguzedge.tail25a227.ts.net/app/</code>; for your own, for example
           <code>https://mana.example.net/app/</code>.</li>
           <li>Tap <strong>Share</strong> (the square with an arrow), then <strong>Add to Home
           Screen</strong>, then <strong>Add</strong>.</li>
@@ -171,7 +180,7 @@
           phone.</li>
           <li>On the iPhone, open Settings, General, VPN and Device Management, and trust your
           Apple ID. Turn on Developer Mode if iOS asks (Settings, Privacy and Security).</li>
-          <li>Open Mana and connect it to your server.</li>
+          <li>Open Mana, then sign up on the Mana free server or connect it to your own.</li>
         </ol>
         <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 4.2L2.6 18a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17h.01"/></svg><p><strong>Refresh every 7 days.</strong> Apps signed with a
         free Apple ID stop opening after a week. AltStore can refresh Mana automatically when your
@@ -180,7 +189,7 @@
 
         <h2 id="windows">Windows</h2>
         <ol class="steps">
-          <li>Download <a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v0.9.0-alpha.1/mana-0.9.0-alpha.1-windows-x64.zip"><code>mana-0.9.0-alpha.1-windows-x64.zip</code></a> and unzip it into a folder of
+          <li>Download <a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v1.0.0/mana-1.0.0-windows-x64.zip"><code>mana-1.0.0-windows-x64.zip</code></a> and unzip it into a folder of
           your own, for example <code>Documents\Mana</code>. Keep all the files together.</li>
           <li>Run <code>mana.exe</code>. If SmartScreen does not recognise the app, choose
           <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
@@ -190,8 +199,8 @@
 
         <h2 id="linux">Linux</h2>
         <ol class="steps">
-          <li>Download <a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v0.9.0-alpha.1/mana-0.9.0-alpha.1-linux-x64.tar.gz"><code>mana-0.9.0-alpha.1-linux-x64.tar.gz</code></a>, then run:
-<pre><code>mkdir -p ~/mana &amp;&amp; tar -xzf mana-0.9.0-alpha.1-linux-x64.tar.gz -C ~/mana &amp;&amp; ~/mana/mana</code></pre></li>
+          <li>Download <a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v1.0.0/mana-1.0.0-linux-x64.tar.gz"><code>mana-1.0.0-linux-x64.tar.gz</code></a>, then run:
+<pre><code>mkdir -p ~/mana &amp;&amp; tar -xzf mana-1.0.0-linux-x64.tar.gz -C ~/mana &amp;&amp; ~/mana/mana</code></pre></li>
           <li>Mana needs glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Linux Mint 21+), GTK 3, a
           secret service such as GNOME Keyring or KWallet, and GStreamer for voice notes. On a
           minimal Debian or Ubuntu install:
@@ -204,7 +213,8 @@
 
         <h2 id="browser">In a browser</h2>
         <p>Every Mana server can offer the web app at its own address followed by
-        <code>/app/</code>. It works in Chrome, Edge, Firefox and Safari on Android, Windows, Mac and
+        <code>/app/</code>. For the Mana free server, open
+        <a href="https://karguzedge.tail25a227.ts.net/app/"><code>https://karguzedge.tail25a227.ts.net/app/</code></a>. It works in Chrome, Edge, Firefox and Safari on Android, Windows, Mac and
         Linux, and Chrome and Edge offer <strong>Install app</strong> in their menu. The web app only
         works over <code>https://</code>, because browsers allow encryption keys, the camera and the
         microphone only on secure addresses.</p>
@@ -218,7 +228,7 @@
 sha256sum -c SHA256SUMS --ignore-missing
 
 # Windows (PowerShell)
-Get-FileHash .\mana-0.9.0-alpha.1-windows-x64.zip -Algorithm SHA256</code></pre>
+Get-FileHash .\mana-1.0.0-windows-x64.zip -Algorithm SHA256</code></pre>
         <p>If the values differ, do not install the file, and please
         <a href="mailto:karguz609@gmail.com">tell us</a>.</p>
 
@@ -265,6 +275,8 @@ Get-FileHash .\mana-0.9.0-alpha.1-windows-x64.zip -Algorithm SHA256</code></pre>
           <ul>
             <li><a href="about.html">About</a></li>
             <li><a href="privacy.html#policy">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+            <li><a href="delete-account.html">Delete account</a></li>
             <li><a href="https://github.com/EdgeAdaptics/mana-spaces/blob/main/SECURITY.md">Security</a></li>
             <li><a href="about.html#licence">Licence</a></li>
             <li><a href="https://edgeadaptics.github.io/">EdgeAdaptics</a></li>

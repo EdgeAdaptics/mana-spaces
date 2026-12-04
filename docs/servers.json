@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "servers": [
+    {
+      "id": "free",
+      "name": "Mana free server",
+      "url": "https://karguzedge.tail25a227.ts.net",
+      "description": "Hosted by the Mana team. Free while in beta.",
+      "privacy_url": "https://edgeadaptics.github.io/mana-spaces/privacy.html",
+      "terms_url": "https://edgeadaptics.github.io/mana-spaces/terms.html",
+      "demo": false
+    }
+  ]
+}
