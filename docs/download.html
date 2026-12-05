@@ -119,8 +119,8 @@
           <tbody>
             <tr><td><a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v1.0.1/mana-1.0.1-android-arm64.apk"><code>mana-1.0.1-android-arm64.apk</code></a><br>about 21 MB</td><td>Most phones and tablets (64-bit, from about 2017 on). Start
             with this one.</td></tr>
-            <tr><td><a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v1.0.1/mana-1.0.1-android-armv7.apk"><code>mana-1.0.1-android-armv7.apk</code></a><br>about 19 MB</td><td>Older 32-bit phones and most Android TVs. If the first file
-            says "App not installed", use this one.</td></tr>
+            <tr><td><a href="https://github.com/EdgeAdaptics/mana-spaces/releases/download/v1.0.1/mana-1.0.1-android-armv7.apk"><code>mana-1.0.1-android-armv7.apk</code></a><br>about 19 MB</td><td>Older 32-bit phones (from before about 2017) and most Android
+            TVs. Newer phones cannot install it.</td></tr>
           </tbody>
         </table></div>
         <p>Updating an earlier Mana? On a 64-bit phone, take the arm64 file. It installs over the
@@ -143,6 +143,24 @@
         Android 7; use the <a href="#browser">web app</a> instead), the download did not finish
         (delete it and download again in Chrome, on Wi-Fi if you can), or a messaging app changed
         the file on the way (download it from this page rather than forwarding it).</p>
+        <p id="not-installed"><strong>"App not installed"</strong>: tap the message for details,
+        or look at the words after it.</p>
+        <ul>
+          <li><strong>"conflicts with an existing package"</strong>: another copy of Mana, built
+          differently, is already on the phone (for example a test copy). Uninstall that Mana first
+          (Settings, Apps, Mana, Uninstall), then install again. Uninstalling removes Mana's data on
+          the phone, so afterwards link it again from another device or with your recovery
+          code.</li>
+          <li><strong>"isn't compatible with your phone"</strong>: you have the wrong file. Phones
+          from about 2017 on, and every phone on Android 14 or newer, need the arm64 file.</li>
+          <li><strong>"not enough storage"</strong>: free about 150 MB and try again.</li>
+          <li><strong>"blocked"</strong> by Play Protect, Samsung Auto Blocker or Advanced
+          Protection: these block every app from outside Google Play. Tap <strong>More
+          details</strong>, then <strong>Install anyway</strong>, or switch the blocker off for the
+          install (Samsung: Settings, Security and privacy, Auto Blocker).</li>
+          <li>Something else: delete the file, download it again in Chrome, and check it is about
+          21 MB.</li>
+        </ul>
         <p>Both files are for phones, tablets and TVs with an ARM processor, which is nearly all of
         them. They do not install on x86_64 Android emulators. Mana is made for phones: on a TV it
         installs, but in places it needs a remote with a mouse pointer or a keyboard.</p>

@@ -77,8 +77,8 @@
       parts.push(primary("Download Mana for Android (" + f.size + ")", BASE + f.name));
       var p = el("p", "muted small");
       if (d.abi === "arm64") {
-        p.append("Phone says “App not installed”? It may be an older 32-bit phone: ",
-          link("get the version for older phones", BASE + other.name), ".");
+        p.append("Phone says “App not installed”? ", link("See what to do", "#not-installed"),
+          ". Phones from before about 2017 need ", link("the 32-bit version", BASE + other.name), ".");
       } else {
         p.append("Doesn't install? Try ", link("the 64-bit version", BASE + other.name), ".");
       }
