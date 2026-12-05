@@ -51,7 +51,9 @@
       return hint.then(function (b) {
         // No hint: a phone is most likely 64-bit, a TV most likely 32-bit.
         var abi = b === "32" ? "armv7" : (b === "64" ? "arm64" : (tv ? "armv7" : "arm64"));
-        return { os: "android", tv: tv, abi: abi };
+        // Phones too old to update Chrome still report their real Android version.
+        var m = /Android (\d+)/.exec(ua), ver = m ? parseInt(m[1], 10) : 99;
+        return { os: "android", tv: tv, abi: abi, ver: ver };
       });
     }
     if (/Windows/i.test(ua)) return Promise.resolve({ os: "windows" });
@@ -64,7 +66,11 @@
     var box = document.querySelector("[data-for-you]");
     if (!box) return;
     var parts = [];
-    if (d.os === "android") {
+    if (d.os === "android" && d.ver < 7) {
+      parts.push(el("p", "eyebrow", "For this phone"));
+      parts.push(el("p", "muted small", "This phone runs Android " + d.ver + ". Mana needs Android 7 or newer, so the app will not install here (Android says it cannot parse the file). Use the web app in Chrome instead."));
+      parts.push(primary("Use Mana in the browser", "#browser"));
+    } else if (d.os === "android") {
       var f = FILES[d.abi];
       var other = d.abi === "arm64" ? FILES.armv7 : FILES.arm64;
       parts.push(el("p", "eyebrow", d.tv ? "For this Android TV" : "For this phone"));
